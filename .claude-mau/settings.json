@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "Stop": [
+      { "hooks": [ { "type": "command", "command": "node ban-do-cong-viec/ban-do-cong-viec.js --hook" } ] }
+    ]
+  }
+}
